@@ -1,0 +1,1 @@
+<script src="{{ asset('Bootstrap5/js/bootstrap.bundle.min.js') }}"></script>
